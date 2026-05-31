@@ -1,0 +1,152 @@
+body {
+  margin: 0;
+  background: #f5f7fa;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  text-align: center;
+  padding: 30px;
+}
+
+h1 {
+  color: #1f2937;
+  font-size: 64px;
+}
+
+.navbar {
+  margin: 20px 0;
+}
+
+.navbar button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  margin: 8px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 30px 0;
+}
+
+.card {
+  background: white;
+  width: 260px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  font-size: 20px;
+}
+
+.card p {
+  font-size: 30px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.batch-table {
+  width: 85%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.batch-table th {
+  background: #2563eb;
+  color: white;
+  padding: 15px;
+  font-size: 18px;
+}
+
+.batch-table td {
+  padding: 15px;
+  border: 1px solid #ddd;
+}
+
+.prediction-card {
+  width: 700px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.prediction-card input {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.prediction-card button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  margin-top: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.prediction-card h3 {
+  color: #16a34a;
+  margin-top: 20px;
+  font-size: 28px;
+}
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+  background: #1f2937;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  background: #2563eb;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  background: #1d4ed8;
+}
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+  background-color: #1f2937;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  background: #2563eb;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  background: #1d4ed8;
+}
